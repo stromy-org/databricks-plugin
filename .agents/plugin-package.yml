@@ -23,14 +23,9 @@ targets:
 - vscode
 - kiro
 - gemini
-portable_capabilities:
-  plugin-workflows:
-    summary: Workflows authored for this plugin and shipped inside it
-    skills:
-    - getting-started
+portable_capabilities: {}
 skills:
-  include:
-  - getting-started
+  include: []
   provider_extras:
   - skill: asset-editor
     providers:
