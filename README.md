@@ -1,5 +1,10 @@
 # Databricks Deliverables
 
+> **Retired 2026-12-05.** This repository is no longer maintained and will be
+> archived (read-only). Do not install it or open new work here. Its lifecycle
+> record lives in the `stromy-org` catalog; a revival starts from the transition
+> receipt there.
+
 Claude Code plugin for Databricks branded deliverables
 
 ## Prerequisites
